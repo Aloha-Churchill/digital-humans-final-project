@@ -1,7 +1,7 @@
 # Multi-view SMPLify for EgoHumans
 
 
-This is the repository for our final project for the Digital Humans class at ETH Zurich, during the Spring Semester 2026.
+This is the repository for our (Konstantin Luncy, Simon Wadsack, and Aloha Churchill) final project for the Digital Humans class at ETH Zurich, during the Spring Semester 2026.
 
 
 **Description:** Multi-view 3D human body reconstruction for the EgoHumans dataset. The pipeline takes TokenHMR monocular SMPL estimates, anchors them to known Aria head-rig positions, and refines body pose through multi-view 2D keypoint reprojection. Full methodology is described in the accompanying report: *Global 3D Human Reconstruction with Ego-centric Guidance* (ETH Zurich, 2026).
