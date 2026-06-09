@@ -1,0 +1,8 @@
+viser>=0.2.0
+numpy
+opencv-python
+Pillow
+smplx
+trimesh
+scipy
+tqdm

@@ -1,0 +1,62 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+*.egg
+dist/
+build/
+.eggs/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Conda / virtual environments
+env/
+venv/
+ENV/
+envs/
+*.conda/
+conda-meta/
+miniconda*/
+anaconda*/
+
+# Large model weights and checkpoints (not tracked by LFS)
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.h5
+*.hdf5
+data/checkpoints/
+TokenHMR/data/
+
+# Dataset files (stored on external drive, not in repo)
+*.npy
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.obj
+*.ply
+*.pcd
+*.npz
+
+# Full external repos (too large; only modified_deps/ is tracked)
+/egohumans/
+/TokenHMR/
+
+# Generated cache and outputs
+visualization/.cache/
+
+# Editor and OS
+.env
+.DS_Store
+Thumbs.db
+*.log
+*.swp
+.vscode/
+.idea/
